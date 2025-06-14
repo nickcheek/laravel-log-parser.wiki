@@ -21,9 +21,9 @@ sudo chmod +x /usr/local/bin/logparse
 ```bash
 
 ### Linux
-curl -L "https://github.com/nickcheek/laravel-log-parser/releases/latest/download/logparse-linux-amd64" -o logparse
-sudo mv logparse /usr/local/bin/
-sudo chmod +x /usr/local/bin/logparse
+curl -L "https://github.com/nickcheek/laravel-log-parser/releases/latest/download/logparse-linux-amd64" -o parse
+sudo mv parse /usr/local/bin/
+sudo chmod +x /usr/local/bin/parse
 
 ```
 ### Windows
@@ -41,8 +41,8 @@ Requires Go 1.19+:
 
 git clone https://github.com/nickcheek/laravel-log-parser.git
 cd laravel-log-parser
-go build -o logparse parse.go
-sudo mv logparse /usr/local/bin/
+go build -o parse parse.go
+sudo mv parse /usr/local/bin/
 
 ## Method 4: Go Install
 
@@ -54,8 +54,8 @@ go install github.com/nickcheek/laravel-log-parser@latest
 
 Test the installation:
 
-logparse --help
-logparse --version
+parse --help
+parse --version
 
 ## Updating
 
