@@ -6,9 +6,17 @@ Download the latest release for your platform:
 
 ### macOS
 ```bash
+
+# intel mac
 curl -L "https://github.com/nickcheek/laravel-log-parser/releases/latest/download/logparse-darwin-amd64" -o logparse
 sudo mv logparse /usr/local/bin/
 sudo chmod +x /usr/local/bin/logparse
+
+# silicon mac
+curl -L "https://github.com/nickcheek/laravel-log-parser/releases/latest/download/logparse-darwin-arm64" -o logparse
+sudo mv logparse /usr/local/bin/
+sudo chmod +x /usr/local/bin/logparse
+
 ```
 ```bash
 
@@ -16,6 +24,7 @@ sudo chmod +x /usr/local/bin/logparse
 curl -L "https://github.com/nickcheek/laravel-log-parser/releases/latest/download/logparse-linux-amd64" -o logparse
 sudo mv logparse /usr/local/bin/
 sudo chmod +x /usr/local/bin/logparse
+
 ```
 ### Windows
 Download logparse-windows-amd64.exe from the releases page and add it to your PATH.
